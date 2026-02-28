@@ -13,6 +13,12 @@ https://uppdatera.eniro.se/person
 ## MrKoll.se
 https://mrkoll.se/om/andra-uppgifter/
 
+## Birthday.se
+Sök på dig själv, kopiera URL:en och maila sedan info@birthday.se och be att få bli borttagen.
+
+## Upplysning.se
+Sök på dig själv, kopiera URL:en och använd sedan kontaktformuläret på https://www.upplysning.se/kontakta-oss och be att få bli borttagen.
+
 ### Övriga tips
 - Spärra obehörig adressändring hos Skatteverket: https://www7.skatteverket.se/portal/soa/
 - Spärra obehörig ändring av postadress hos Adressändring: https://www.adressandring.se/vara-tjanster/adresslaset
