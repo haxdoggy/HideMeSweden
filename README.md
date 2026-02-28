@@ -16,6 +16,7 @@ https://mrkoll.se/om/andra-uppgifter/
 ### Övriga tips
 - Spärra obehörig adressändring hos Skatteverket: https://www7.skatteverket.se/portal/soa/
 - Spärra obehörig ändring av postadress hos Adressändring: https://www.adressandring.se/vara-tjanster/adresslaset
+- Registrera dig för Digital Myndighetspost istället för brev via: https://minmyndighetspost.se/
 
 - Införskaffa en fysisk nyckel till dina konton i sociala medier, mail osv, förslagsvis en Yubikey: https://www.kjell.com/se/varumarken/yubico
 - Använd en gedigen lösenordshanterare som funkar på alla plattformar: https://bitwarden.com/
