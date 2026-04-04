@@ -1,36 +1,126 @@
 # HideMeSweden
-Guide i hur du döljer din personliga information från den lagens långa arm "offentlighetsprincipen" samt tips om hur du skyddar dig och dina prylar på internet.
 
-## Hitta.se
+Guide för att skydda dina personuppgifter från offentlighetsprincipens långarmar och säkra ditt digitala liv.
+
+---
+
+## 📋 Innehål
+
+- [Svenska personuppgiftssidor](#svenska-personuppgiftssidor)
+- [Myndigheter & adressskydd](#myndigheter--adressskydd)
+- [Digital säkerhet](#digital-säkerhet)
+- [Systemhärdning](#systemhärdning)
+- [Viktiga tips](#viktiga-tips)
+
+---
+
+## 🔍 Svenska Personuppgiftssidor
+
+### Hitta.se
 https://www.hitta.se/kontakta-oss/ta-bort-kontaktsida
 
-## Ratsit.se
+### Ratsit.se
 https://www.ratsit.se/tabort
 
-## Eniro.se
+### Eniro.se
 https://uppdatera.eniro.se/person
 
-## MrKoll.se
+### MrKoll.se
 https://mrkoll.se/om/andra-uppgifter/
 
-## Birthday.se
-Sök på dig själv, kopiera URL:en och maila sedan info@birthday.se och be att få bli borttagen.
+### Birthday.se
+Sök på dig själv, kopiera URL:en och mejla info@birthday.se
 
-## Upplysning.se
-Sök på dig själv, kopiera URL:en och använd sedan kontaktformuläret på https://www.upplysning.se/kontakta-oss och be att få bli borttagen.
+### Upplysning.se
+Sök på dig själv, kopiera URL:en och använd kontaktformuläret på https://www.upplysning.se/kontakta-oss
 
-### Övriga tips
-- Spärra obehörig adressändring hos Skatteverket: https://www7.skatteverket.se/portal/soa/
-- Spärra obehörig ändring av postadress hos Adressändring: https://www.adressandring.se/vara-tjanster/adresslaset
-- Registrera dig för Digital Myndighetspost istället för brev via: https://minmyndighetspost.se/
+---
 
-- Införskaffa en fysisk nyckel till dina konton i sociala medier, mail osv, förslagsvis en Yubikey: https://www.kjell.com/se/varumarken/yubico
-- Använd en gedigen lösenordshanterare som funkar på alla plattformar: https://bitwarden.com/
-- Dölj dina DNS-förfrågningar, undvik spårande annonser, scams och malware: https://nextdns.io/
-- Härda din Windowsdator: https://github.com/beerisgood/Windows11_Hardening
-- Härda din Mac: https://github.com/ataumo/macos_hardening
-- Använd en VPN: https://mullvad.net eller https://protonvpn.com/
-- Använd en säker mail: https://proton.me/mail
-- Använd en privacy-baserad webbläsare förslagsvis Brave eller Mullvad Browser
+## 🏛️ Myndigheter & adressskydd
 
-Lägg inte alla ägg i samma kort. Det vill säga: Även om tex Proton erbjuder både VPN och lösenordshanterare eller att iPhone har en inbyggd lösenordshanterare så är det klokt att separera dina olika tjänster. Om en av tjänsterna ligger nere eller blir hackad har du fortfarande åtkomst till övriga.
+### Skatteverket - Adressspärr
+https://www7.skatteverket.se/portal/soa/
+
+Förhindra obehörig adressändring
+
+### Adressändring.se - Adresslås
+https://www.adressandring.se/vara-tjanster/adresslaset
+
+Skydda din postadress
+
+### Digital Myndighetspost
+https://minmyndighetspost.se/
+
+Få myndighetspost digitalt istället för via brev
+
+---
+
+## 🔐 Digital Säkerhet
+
+### Fysiska säkerhetsnycklar
+- **Yubikey:** https://www.kjell.com/se/varumarken/yubico
+- Använd för Google, Microsoft, sociala medier
+
+### Lösenordshanterare
+- **Bitwarden:** https://bitwarden.com/ (öppen källkod, gratis)
+
+### DNS-säkerhet
+- **NextDNS:** https://nextdns.io/ (blockerar malware & spårning)
+
+### VPN
+- **Mullvad:** https://mullvad.net (gratis, ingen loggning)
+- **ProtonVPN:** https://protonvpn.com
+
+### E-post
+- **Proton Mail:** https://proton.me/mail (krypterad, privat)
+
+### Webbläsare
+- **Brave:** blockerar annonser & spårning
+- **Mullvad Browser:** https://mullvad.net
+
+---
+
+## 💻 Systemhärdning
+
+### Windows 11
+https://github.com/beerisgood/Windows11_Hardening
+
+### macOS
+https://github.com/ataumo/macos_hardening
+
+---
+
+## 💡 Viktiga Tips
+
+### Regel 1: Separera dina tjänster
+Använd inte samma leverantör för allt. Om en tjänst blir hackad eller ligger nere, har du fortfarande åtkomst till de andra.
+
+**Exempel:**
+- Lösenordshanterare: Bitwarden
+- VPN: Mullvad
+- E-post: Proton Mail
+- DNS: NextDNS
+
+### Regel 2: Kontrollera regelbundet
+Sök på dig själv på alla sidor ovan minst några gånger per år och begär borttagning vid behov.
+
+### Regel 3: Fråga innan du delar
+Innan du ger personuppgifter - behöver tjänsten den? Vem äger den? Kan du radera senare?
+
+---
+
+## 🤝 Bidra
+
+Har du uppdateringar eller tips? [Se CONTRIBUTING.md](CONTRIBUTING.md)
+
+---
+
+## 📜 Licens
+
+[MIT-licensen](LICENSE)
+
+---
+
+## ⚠️ Ansvarsfriskrivning
+
+Denna guide tillhandahålls i informativt syfte. Vi tar inget ansvar för konsekvenser eller ändringar i tjänsternas möjligheter.
