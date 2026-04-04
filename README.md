@@ -1,10 +1,10 @@
 # HideMeSweden
 
-Guide för att skydda dina personuppgifter från offentlighetsprincipens långarmar och säkra ditt digitala liv.
+Guide för att skydda dina personuppgifter från offentlighetsprincipens långa armar och säkra ditt digitala liv.
 
 ---
 
-## 📋 Innehål
+## 📋 Innehåll
 
 - [Svenska personuppgiftssidor](#svenska-personuppgiftssidor)
 - [Myndigheter & adressskydd](#myndigheter--adressskydd)
@@ -123,4 +123,4 @@ Har du uppdateringar eller tips? [Se CONTRIBUTING.md](CONTRIBUTING.md)
 
 ## ⚠️ Ansvarsfriskrivning
 
-Denna guide tillhandahålls i informativt syfte. Vi tar inget ansvar för konsekvenser eller ändringar i tjänsternas möjligheter.
+Denna guide tillhandahålls i informativt syfte. Jag tar inget ansvar för konsekvenser av ändringar, att använda eller inte använda tjänsterna.
