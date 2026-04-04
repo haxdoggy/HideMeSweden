@@ -10,13 +10,13 @@ Tack för ditt intresse! Här är hur du kan hjälpa:
 - Stavfel och förbättringar
 - Idéer via Issues
 
-## 📝 Hur Du Bidrar
+## 📝 Hur du kan bidra
 
 ### Via Pull Request
 
-1. Fork repot
+1. Forka repot
 2. Gör dina ändringar i `README.md`
-3. Öppna en PR med kort beskrivning
+3. Öppna en Pull Request med kort beskrivning
 
 ### Via Issues
 
@@ -33,7 +33,7 @@ https://länk-till-tjänsten
 Kort beskrivning
 ```
 
-Det är det! Vi vill ha det enkelt.
+Thats it! Jag vill ha det enkelt.
 
 ## 💡 Tips
 
@@ -48,4 +48,4 @@ Det är det! Vi vill ha det enkelt.
 
 ---
 
-Tack för att du hjälper till! 🇸🇪
+Tack för att du bidrar!
