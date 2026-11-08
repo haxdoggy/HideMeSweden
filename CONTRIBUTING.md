@@ -33,11 +33,11 @@ https://länk-till-tjänsten
 Kort beskrivning
 ```
 
-Thats it! Jag vill ha det enkelt.
+Det var allt! Jag vill hålla det enkelt.
 
 ## 💡 Tips
 
-- Testa länkarna innan du submittar
+- Testa länkarna innan du skickar in
 - Skriv på svenska
 - Håll det kort och direkt
 - En ändring per PR är bättre än många på en gång
